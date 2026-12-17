@@ -116,7 +116,7 @@ jobs:
 
       - name: Create Pull Request
         if: steps.update.outputs.should_close != 'true'
-        uses: peter-evans/create-pull-request@v5
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "Update organizations.json from issue #${{ github.event.issue.number }}"
